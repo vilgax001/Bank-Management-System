@@ -7,3 +7,4 @@ print(type(a))
 print(ord(b))
 d=12
 print(d)
+print("hellow ")
