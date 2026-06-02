@@ -5,3 +5,5 @@ c=str(c)
 print(c)
 print(type(a))
 print(ord(b))
+d=12
+print(d)
