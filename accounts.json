@@ -1,0 +1,31 @@
+[
+    {
+        "name": "asdf",
+        "age": 18,
+        "email": "80adityadubey@gmail.com",
+        "pin": 1234,
+        "accountNo": 425682,
+        "balance": 0,
+        "transactions": []
+    },
+    {
+        "name": "Asdf",
+        "age": 18,
+        "email": "80adityadubey@gmail.com",
+        "pin": 1234,
+        "accountNo": 173635,
+        "balance": 5001,
+        "transactions": [
+            {
+                "type": "Deposit",
+                "amount": 1,
+                "time": "10-06-2026 00:20"
+            },
+            {
+                "type": "Deposit",
+                "amount": 5000,
+                "time": "10-06-2026 00:20"
+            }
+        ]
+    }
+]
